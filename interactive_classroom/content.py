@@ -48,13 +48,20 @@ PUBLISHED = {LESSON: ACTIVITY, 'escritorio': DESKTOP_ACTIVITY, **EXPLORER_ACTIVI
              **ROBOTICS_FIRST_ACTIVITIES, **PRIMARY_ACTIVITIES, **ANNUAL_ACTIVITIES}
 
 
+def activity_is_released(activity):
+    grade = activity['grade']
+    subject = activity.get('subject', 'informatica')
+    subjects_by_grade = getattr(settings, 'AULA_RELEASED_SUBJECTS_BY_GRADE', None)
+    if subjects_by_grade is not None:
+        return subject in subjects_by_grade.get(grade, ())
+    grades = getattr(settings, 'AULA_RELEASED_GRADES', ['*'])
+    subjects = getattr(settings, 'AULA_RELEASED_SUBJECTS', None)
+    return ('*' in grades or grade in grades) and (subjects is None or subject in subjects)
+
+
 def published_activity(lesson):
     activity = PUBLISHED.get(lesson)
-    released_grades = getattr(settings, 'AULA_RELEASED_GRADES', ['*'])
-    released_subjects = getattr(settings, 'AULA_RELEASED_SUBJECTS', None)
-    if (activity is None
-            or ('*' not in released_grades and activity.get('grade') not in released_grades)
-            or (released_subjects is not None and activity.get('subject', 'informatica') not in released_subjects)):
+    if activity is None or not activity_is_released(activity):
         raise ValidationError({'lesson': 'Esta clase todavía no tiene una actividad final publicada.'})
     return deepcopy(activity)
 

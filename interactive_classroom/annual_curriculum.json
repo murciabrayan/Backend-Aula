@@ -391,6 +391,104 @@
         }
       ],
       "subject": "robotica"
+    },
+    "informatica-segundo-cartel-digital-partes-cartel": {
+      "lesson": "informatica-segundo-cartel-digital-partes-cartel",
+      "version": "INF-2-C09-partes-cartel-v1",
+      "title": "Diseño de un cartel digital",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Un mensaje que se lee rápido",
+      "stations": [
+        {
+          "id": "partes-cartel-1",
+          "title": "Ordena las piezas del cartel"
+        }
+      ],
+      "subject": "informatica",
+      "scope": "part",
+      "parent_lesson": "informatica-segundo-cartel-digital",
+      "part": "partes-cartel",
+      "part_title": "Un mensaje que se lee rápido"
+    },
+    "informatica-segundo-cartel-digital-dibujo-pixeles": {
+      "lesson": "informatica-segundo-cartel-digital-dibujo-pixeles",
+      "version": "INF-2-C09-dibujo-pixeles-v1",
+      "title": "Diseño de un cartel digital",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Dibujamos con píxeles",
+      "stations": [
+        {
+          "id": "dibujo-pixeles-1",
+          "title": "Pinta una flecha por píxeles"
+        }
+      ],
+      "subject": "informatica",
+      "scope": "part",
+      "parent_lesson": "informatica-segundo-cartel-digital",
+      "part": "dibujo-pixeles",
+      "part_title": "Dibujamos con píxeles"
+    },
+    "informatica-segundo-cartel-digital-cartel-contraste": {
+      "lesson": "informatica-segundo-cartel-digital-cartel-contraste",
+      "version": "INF-2-C09-cartel-contraste-v1",
+      "title": "Diseño de un cartel digital",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Contraste y tamaño",
+      "stations": [
+        {
+          "id": "cartel-contraste-1",
+          "title": "Mejora el cartel"
+        }
+      ],
+      "subject": "informatica",
+      "scope": "part",
+      "parent_lesson": "informatica-segundo-cartel-digital",
+      "part": "cartel-contraste",
+      "part_title": "Contraste y tamaño"
+    },
+    "informatica-segundo-cartel-digital-cartel-archivo": {
+      "lesson": "informatica-segundo-cartel-digital-cartel-archivo",
+      "version": "INF-2-C09-cartel-archivo-v1",
+      "title": "Diseño de un cartel digital",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Revisamos antes de compartir",
+      "stations": [
+        {
+          "id": "cartel-archivo-1",
+          "title": "Entrega el cartel paso a paso"
+        }
+      ],
+      "subject": "informatica",
+      "scope": "part",
+      "parent_lesson": "informatica-segundo-cartel-digital",
+      "part": "cartel-archivo",
+      "part_title": "Revisamos antes de compartir"
+    },
+    "informatica-segundo-cartel-digital": {
+      "lesson": "informatica-segundo-cartel-digital",
+      "version": "INF-2-C09-final-v1",
+      "title": "Diseño de un cartel digital",
+      "grade": "Segundo",
+      "activity_title": "Actividad final: Diseño de un cartel digital",
+      "stations": [
+        {
+          "id": "inf2c9-1",
+          "title": "Ordena las piezas del cartel"
+        },
+        {
+          "id": "inf2c9-2",
+          "title": "Pinta una flecha por píxeles"
+        },
+        {
+          "id": "inf2c9-3",
+          "title": "Mejora el cartel"
+        },
+        {
+          "id": "inf2c9-4",
+          "title": "Entrega el cartel paso a paso"
+        }
+      ],
+      "subject": "informatica"
     }
   },
   "rules": {
@@ -589,6 +687,56 @@
         "checked": true
       },
       "rob1c4-4": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "INF-2-C09-partes-cartel-v1": {
+      "partes-cartel-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "INF-2-C09-dibujo-pixeles-v1": {
+      "dibujo-pixeles-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "INF-2-C09-cartel-contraste-v1": {
+      "cartel-contraste-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "INF-2-C09-cartel-archivo-v1": {
+      "cartel-archivo-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "INF-2-C09-final-v1": {
+      "inf2c9-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "inf2c9-2": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "inf2c9-3": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "inf2c9-4": {
         "completed": true,
         "solved": 1,
         "checked": true

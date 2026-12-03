@@ -1,0 +1,1644 @@
+{
+  "activities": {
+    "entorno-trabajo-acceso": {
+      "lesson": "entorno-trabajo-acceso",
+      "version": "INF-2-C01-acceso-v2",
+      "title": "Exploradores digitales",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Tutorial: iniciar sesión",
+      "stations": [
+        {
+          "id": "acceso-1",
+          "title": "Una contraseña de práctica"
+        },
+        {
+          "id": "acceso-2",
+          "title": "Probamos el ingreso"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "entorno-trabajo",
+      "part": "acceso",
+      "part_title": "Tutorial: iniciar sesión"
+    },
+    "entorno-trabajo-escritorio": {
+      "lesson": "entorno-trabajo-escritorio",
+      "version": "INF-2-C01-escritorio-v2",
+      "title": "Exploradores digitales",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Mi rincón digital",
+      "stations": [
+        {
+          "id": "escritorio-1",
+          "title": "Une las zonas del escritorio"
+        },
+        {
+          "id": "escritorio-2",
+          "title": "Abrimos un programa"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "entorno-trabajo",
+      "part": "escritorio",
+      "part_title": "Mi rincón digital"
+    },
+    "entorno-trabajo-produccion": {
+      "lesson": "entorno-trabajo-produccion",
+      "version": "INF-2-C01-produccion-v2",
+      "title": "Exploradores digitales",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Artistas digitales",
+      "stations": [
+        {
+          "id": "produccion-1",
+          "title": "Parejas de herramientas"
+        },
+        {
+          "id": "produccion-2",
+          "title": "Dibuja tu idea"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "entorno-trabajo",
+      "part": "produccion",
+      "part_title": "Artistas digitales"
+    },
+    "entorno-trabajo-repaso": {
+      "lesson": "entorno-trabajo-repaso",
+      "version": "INF-2-C01-repaso-v2",
+      "title": "Exploradores digitales",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Guardar tesoros",
+      "stations": [
+        {
+          "id": "repaso-1",
+          "title": "El camino hasta Guardar"
+        },
+        {
+          "id": "repaso-2",
+          "title": "Guarda y recupera el dibujo"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "entorno-trabajo",
+      "part": "repaso",
+      "part_title": "Guardar tesoros"
+    },
+    "entorno-trabajo": {
+      "lesson": "entorno-trabajo",
+      "version": "INF-2-C01-final-v2",
+      "title": "Exploradores digitales",
+      "grade": "Segundo",
+      "activity_title": "Misión final: Exploradores digitales",
+      "stations": [
+        {
+          "id": "entorno-trabajo-1",
+          "title": "Probamos el ingreso"
+        },
+        {
+          "id": "entorno-trabajo-2",
+          "title": "Abrimos un programa"
+        },
+        {
+          "id": "entorno-trabajo-3",
+          "title": "Dibuja tu idea"
+        },
+        {
+          "id": "entorno-trabajo-4",
+          "title": "Guarda y recupera el dibujo"
+        }
+      ]
+    },
+    "componentes-programas-externos": {
+      "lesson": "componentes-programas-externos",
+      "version": "INF-2-C02-externos-v3",
+      "title": "La computadora y sus partes",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Las partes de la computadora",
+      "stations": [
+        {
+          "id": "externos-1",
+          "title": "Componentes por dentro y por fuera"
+        },
+        {
+          "id": "externos-2",
+          "title": "Definiciones en orden"
+        },
+        {
+          "id": "externos-3",
+          "title": "Sopa de letras del computador"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "componentes-programas",
+      "part": "externos",
+      "part_title": "Las partes de la computadora"
+    },
+    "componentes-programas-internos": {
+      "lesson": "componentes-programas-internos",
+      "version": "INF-2-C02-internos-v2",
+      "title": "La computadora y sus partes",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Software y hardware",
+      "stations": [
+        {
+          "id": "internos-1",
+          "title": "¿Pieza o programa?"
+        },
+        {
+          "id": "internos-2",
+          "title": "¿Cuál de los dos usamos?"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "componentes-programas",
+      "part": "internos",
+      "part_title": "Software y hardware"
+    },
+    "componentes-programas-sistemas": {
+      "lesson": "componentes-programas-sistemas",
+      "version": "INF-2-C02-sistemas-v2",
+      "title": "La computadora y sus partes",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Qué son las TIC",
+      "stations": [
+        {
+          "id": "sistemas-1",
+          "title": "¿Sirve para informar o comunicar?"
+        },
+        {
+          "id": "sistemas-2",
+          "title": "Desafío TIC"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "componentes-programas",
+      "part": "sistemas",
+      "part_title": "Qué son las TIC"
+    },
+    "componentes-programas-repaso": {
+      "lesson": "componentes-programas-repaso",
+      "version": "INF-2-C02-repaso-v2",
+      "title": "La computadora y sus partes",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Qué es la inteligencia artificial",
+      "stations": [
+        {
+          "id": "repaso-1",
+          "title": "Entrenamos un ayudante del océano"
+        },
+        {
+          "id": "repaso-2",
+          "title": "Revisamos los resultados"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "componentes-programas",
+      "part": "repaso",
+      "part_title": "Qué es la inteligencia artificial"
+    },
+    "componentes-programas": {
+      "lesson": "componentes-programas",
+      "version": "INF-2-C02-final-v3",
+      "title": "La computadora y sus partes",
+      "grade": "Segundo",
+      "activity_title": "Misión final: La computadora y sus partes",
+      "stations": [
+        {
+          "id": "componentes-programas-1",
+          "title": "Sopa de letras del computador"
+        },
+        {
+          "id": "componentes-programas-2",
+          "title": "¿Cuál de los dos usamos?"
+        },
+        {
+          "id": "componentes-programas-3",
+          "title": "Desafío TIC"
+        },
+        {
+          "id": "componentes-programas-4",
+          "title": "Revisamos los resultados"
+        }
+      ]
+    },
+    "eventos-eventos": {
+      "lesson": "eventos-eventos",
+      "version": "INF-2-C03-eventos-v2",
+      "title": "Algoritmos",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Repasamos algoritmos",
+      "stations": [
+        {
+          "id": "eventos-1",
+          "title": "Ordena la rutina"
+        },
+        {
+          "id": "eventos-2",
+          "title": "Patrulla de la playa"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "eventos",
+      "part": "eventos",
+      "part_title": "Repasamos algoritmos"
+    },
+    "eventos-secuencias": {
+      "lesson": "eventos-secuencias",
+      "version": "INF-2-C03-secuencias-v2",
+      "title": "Algoritmos",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Algoritmos, robots y juguetes",
+      "stations": [
+        {
+          "id": "secuencias-1",
+          "title": "Herramientas para el robot"
+        },
+        {
+          "id": "secuencias-2",
+          "title": "Encuentra los juguetes"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "eventos",
+      "part": "secuencias",
+      "part_title": "Algoritmos, robots y juguetes"
+    },
+    "eventos-pruebas": {
+      "lesson": "eventos-pruebas",
+      "version": "INF-2-C03-pruebas-v2",
+      "title": "Algoritmos",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Algoritmos con el puma",
+      "stations": [
+        {
+          "id": "pruebas-1",
+          "title": "Una mañana en orden"
+        },
+        {
+          "id": "pruebas-2",
+          "title": "La gallina y el puma"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "eventos",
+      "part": "pruebas",
+      "part_title": "Algoritmos con el puma"
+    },
+    "eventos-repaso": {
+      "lesson": "eventos-repaso",
+      "version": "INF-2-C03-repaso-v2",
+      "title": "Algoritmos",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Eventos",
+      "stations": [
+        {
+          "id": "repaso-1",
+          "title": "¿Evento o acción?"
+        },
+        {
+          "id": "repaso-2",
+          "title": "Teclas y personajes"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "eventos",
+      "part": "repaso",
+      "part_title": "Eventos"
+    },
+    "eventos": {
+      "lesson": "eventos",
+      "version": "INF-2-C03-final-v2",
+      "title": "Algoritmos",
+      "grade": "Segundo",
+      "activity_title": "Misión final: Algoritmos",
+      "stations": [
+        {
+          "id": "eventos-1",
+          "title": "Patrulla de la playa"
+        },
+        {
+          "id": "eventos-2",
+          "title": "Encuentra los juguetes"
+        },
+        {
+          "id": "eventos-3",
+          "title": "La gallina y el puma"
+        },
+        {
+          "id": "eventos-4",
+          "title": "Teclas y personajes"
+        }
+      ]
+    },
+    "bucles-dibujan-repeticion": {
+      "lesson": "bucles-dibujan-repeticion",
+      "version": "INF-2-C04-repeticion-v2",
+      "title": "Bucles",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Bucles",
+      "stations": [
+        {
+          "id": "repeticion-1",
+          "title": "¿Lista o bucle?"
+        },
+        {
+          "id": "repeticion-2",
+          "title": "Reparamos telescopios"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "bucles-dibujan",
+      "part": "repeticion",
+      "part_title": "Bucles"
+    },
+    "bucles-dibujan-dibujos": {
+      "lesson": "bucles-dibujan-dibujos",
+      "version": "INF-2-C04-dibujos-v2",
+      "title": "Bucles",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Bucles, monos y abejas",
+      "stations": [
+        {
+          "id": "dibujos-1",
+          "title": "El mono y las bananas"
+        },
+        {
+          "id": "dibujos-2",
+          "title": "De flor en flor"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "bucles-dibujan",
+      "part": "dibujos",
+      "part_title": "Bucles, monos y abejas"
+    },
+    "bucles-dibujan-depuracion": {
+      "lesson": "bucles-dibujan-depuracion",
+      "version": "INF-2-C04-depuracion-v2",
+      "title": "Bucles",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Bucles con Lita",
+      "stations": [
+        {
+          "id": "depuracion-1",
+          "title": "Completa la idea de bucle"
+        },
+        {
+          "id": "depuracion-2",
+          "title": "Verduras para la ensalada"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "bucles-dibujan",
+      "part": "depuracion",
+      "part_title": "Bucles con Lita"
+    },
+    "bucles-dibujan-repaso": {
+      "lesson": "bucles-dibujan-repaso",
+      "version": "INF-2-C04-repaso-v2",
+      "title": "Bucles",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Dibujos y errores",
+      "stations": [
+        {
+          "id": "repaso-1",
+          "title": "Figuras con bucles"
+        },
+        {
+          "id": "repaso-2",
+          "title": "Arregla el dibujo o recorrido"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "bucles-dibujan",
+      "part": "repaso",
+      "part_title": "Dibujos y errores"
+    },
+    "bucles-dibujan": {
+      "lesson": "bucles-dibujan",
+      "version": "INF-2-C04-final-v2",
+      "title": "Bucles",
+      "grade": "Segundo",
+      "activity_title": "Misión final: Bucles",
+      "stations": [
+        {
+          "id": "bucles-dibujan-1",
+          "title": "Reparamos telescopios"
+        },
+        {
+          "id": "bucles-dibujan-2",
+          "title": "De flor en flor"
+        },
+        {
+          "id": "bucles-dibujan-3",
+          "title": "Verduras para la ensalada"
+        },
+        {
+          "id": "bucles-dibujan-4",
+          "title": "Arregla el dibujo o recorrido"
+        }
+      ]
+    },
+    "bucles-anidados-patrones": {
+      "lesson": "bucles-anidados-patrones",
+      "version": "INF-2-C05-patrones-v2",
+      "title": "Patrones y repetición",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Patrones",
+      "stations": [
+        {
+          "id": "patrones-1",
+          "title": "Encuentra la unidad"
+        },
+        {
+          "id": "patrones-2",
+          "title": "Completa la tira"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "bucles-anidados",
+      "part": "patrones",
+      "part_title": "Patrones"
+    },
+    "bucles-anidados-capy-guyra": {
+      "lesson": "bucles-anidados-capy-guyra",
+      "version": "INF-2-C05-capy-guyra-v2",
+      "title": "Patrones y repetición",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Bucles con Capy y Guyra",
+      "stations": [
+        {
+          "id": "capy-guyra-1",
+          "title": "Forma la definición"
+        },
+        {
+          "id": "capy-guyra-2",
+          "title": "Recorrido junto al río"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "bucles-anidados",
+      "part": "capy-guyra",
+      "part_title": "Bucles con Capy y Guyra"
+    },
+    "bucles-anidados-anidados": {
+      "lesson": "bucles-anidados-anidados",
+      "version": "INF-2-C05-anidados-v2",
+      "title": "Patrones y repetición",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Bucles anidados",
+      "stations": [
+        {
+          "id": "anidados-1",
+          "title": "El oso y los tarros de miel"
+        },
+        {
+          "id": "anidados-2",
+          "title": "Arquitectos de bucles"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "bucles-anidados",
+      "part": "anidados",
+      "part_title": "Bucles anidados"
+    },
+    "bucles-anidados-repaso": {
+      "lesson": "bucles-anidados-repaso",
+      "version": "INF-2-C05-repaso-v2",
+      "title": "Patrones y repetición",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Bucles anidados con Mañic",
+      "stations": [
+        {
+          "id": "repaso-1",
+          "title": "Observatorio de estrellas"
+        },
+        {
+          "id": "repaso-2",
+          "title": "¿Qué cambia al repetir?"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "bucles-anidados",
+      "part": "repaso",
+      "part_title": "Bucles anidados con Mañic"
+    },
+    "bucles-anidados": {
+      "lesson": "bucles-anidados",
+      "version": "INF-2-C05-final-v2",
+      "title": "Patrones y repetición",
+      "grade": "Segundo",
+      "activity_title": "Misión final: Patrones y repetición",
+      "stations": [
+        {
+          "id": "bucles-anidados-1",
+          "title": "Completa la tira"
+        },
+        {
+          "id": "bucles-anidados-2",
+          "title": "Recorrido junto al río"
+        },
+        {
+          "id": "bucles-anidados-3",
+          "title": "Arquitectos de bucles"
+        },
+        {
+          "id": "bucles-anidados-4",
+          "title": "¿Qué cambia al repetir?"
+        }
+      ]
+    },
+    "condicionales-condiciones": {
+      "lesson": "condicionales-condiciones",
+      "version": "INF-2-C06-condiciones-v4",
+      "title": "Condicionales",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Condicionales y granjas",
+      "stations": [
+        {
+          "id": "condiciones-1",
+          "title": "¿Se cumple la condición?"
+        },
+        {
+          "id": "condiciones-2",
+          "title": "Primera cosecha"
+        },
+        {
+          "id": "condiciones-3",
+          "title": "Retira tierra mientras quede en la pila"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "condicionales",
+      "part": "condiciones",
+      "part_title": "Condicionales y granjas"
+    },
+    "condicionales-sensores": {
+      "lesson": "condicionales-sensores",
+      "version": "INF-2-C06-sensores-v2",
+      "title": "Condicionales",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Condicionales con Rufo",
+      "stations": [
+        {
+          "id": "sensores-1",
+          "title": "Rufo encuentra el hueso"
+        },
+        {
+          "id": "sensores-2",
+          "title": "¿Parar o avanzar?"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "condicionales",
+      "part": "sensores",
+      "part_title": "Condicionales con Rufo"
+    },
+    "condicionales-combinacion": {
+      "lesson": "condicionales-combinacion",
+      "version": "INF-2-C06-combinacion-v2",
+      "title": "Condicionales",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Condicionales y abejas",
+      "stations": [
+        {
+          "id": "combinacion-1",
+          "title": "Néctar para el panal"
+        },
+        {
+          "id": "combinacion-2",
+          "title": "Probamos los dos casos"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "condicionales",
+      "part": "combinacion",
+      "part_title": "Condicionales y abejas"
+    },
+    "condicionales-repaso": {
+      "lesson": "condicionales-repaso",
+      "version": "INF-2-C06-repaso-v2",
+      "title": "Condicionales",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Cosechamos la siembra",
+      "stations": [
+        {
+          "id": "repaso-1",
+          "title": "La ruta de cosecha"
+        },
+        {
+          "id": "repaso-2",
+          "title": "Revisa la regla de la huerta"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "condicionales",
+      "part": "repaso",
+      "part_title": "Cosechamos la siembra"
+    },
+    "condicionales": {
+      "lesson": "condicionales",
+      "version": "INF-2-C06-final-v4",
+      "title": "Condicionales",
+      "grade": "Segundo",
+      "activity_title": "Misión final: Condicionales",
+      "stations": [
+        {
+          "id": "condicionales-1",
+          "title": "Retira tierra mientras quede en la pila"
+        },
+        {
+          "id": "condicionales-2",
+          "title": "¿Parar o avanzar?"
+        },
+        {
+          "id": "condicionales-3",
+          "title": "Probamos los dos casos"
+        },
+        {
+          "id": "condicionales-4",
+          "title": "Revisa la regla de la huerta"
+        }
+      ]
+    },
+    "historias-bloques-escenario": {
+      "lesson": "historias-bloques-escenario",
+      "version": "INF-2-C07-escenario-v2",
+      "title": "ScratchJr",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Programar para llegar",
+      "stations": [
+        {
+          "id": "escenario-1",
+          "title": "Prepara el escenario"
+        },
+        {
+          "id": "escenario-2",
+          "title": "Programa para llegar"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "historias-bloques",
+      "part": "escenario",
+      "part_title": "Programar para llegar"
+    },
+    "historias-bloques-colisiones": {
+      "lesson": "historias-bloques-colisiones",
+      "version": "INF-2-C07-colisiones-v4",
+      "title": "ScratchJr",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Juegos y reglas",
+      "stations": [
+        {
+          "id": "colisiones-1",
+          "title": "Dos encuentros, dos respuestas"
+        },
+        {
+          "id": "colisiones-2",
+          "title": "Llegamos a la flor"
+        },
+        {
+          "id": "colisiones-3",
+          "title": "Programa el reinicio y la victoria"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "historias-bloques",
+      "part": "colisiones",
+      "part_title": "Juegos y reglas"
+    },
+    "historias-bloques-mensajes": {
+      "lesson": "historias-bloques-mensajes",
+      "version": "INF-2-C07-mensajes-v2",
+      "title": "ScratchJr",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Mensajes",
+      "stations": [
+        {
+          "id": "mensajes-1",
+          "title": "Sobres que se entienden"
+        },
+        {
+          "id": "mensajes-2",
+          "title": "Una orden, una respuesta"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "historias-bloques",
+      "part": "mensajes",
+      "part_title": "Mensajes"
+    },
+    "historias-bloques-repaso": {
+      "lesson": "historias-bloques-repaso",
+      "version": "INF-2-C07-repaso-v3",
+      "title": "ScratchJr",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Nuestro propio juego",
+      "stations": [
+        {
+          "id": "repaso-1",
+          "title": "Diseña y prueba una idea"
+        },
+        {
+          "id": "repaso-2",
+          "title": "Prueba el encuentro final"
+        },
+        {
+          "id": "repaso-3",
+          "title": "Mi taller de programación"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "historias-bloques",
+      "part": "repaso",
+      "part_title": "Nuestro propio juego"
+    },
+    "historias-bloques": {
+      "lesson": "historias-bloques",
+      "version": "INF-2-C07-final-v4",
+      "title": "ScratchJr",
+      "grade": "Segundo",
+      "activity_title": "Misión final: ScratchJr",
+      "stations": [
+        {
+          "id": "historias-bloques-1",
+          "title": "Programa para llegar"
+        },
+        {
+          "id": "historias-bloques-2",
+          "title": "Programa el reinicio y la victoria"
+        },
+        {
+          "id": "historias-bloques-3",
+          "title": "Una orden, una respuesta"
+        },
+        {
+          "id": "historias-bloques-4",
+          "title": "Mi taller de programación"
+        }
+      ]
+    },
+    "confianza-digital-identidad": {
+      "lesson": "confianza-digital-identidad",
+      "version": "INF-2-C08-identidad-v2",
+      "title": "Ciudadanía digital",
+      "grade": "Segundo",
+      "activity_title": "Actividad: ¿Quién está realmente detrás de la pantalla?",
+      "stations": [
+        {
+          "id": "identidad-1",
+          "title": "¿Qué se protege?"
+        },
+        {
+          "id": "identidad-2",
+          "title": "Expedientes de perfiles"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "confianza-digital",
+      "part": "identidad",
+      "part_title": "¿Quién está realmente detrás de la pantalla?"
+    },
+    "confianza-digital-semaforo": {
+      "lesson": "confianza-digital-semaforo",
+      "version": "INF-2-C08-semaforo-v2",
+      "title": "Ciudadanía digital",
+      "grade": "Segundo",
+      "activity_title": "Actividad: ¿Esta situación me da confianza?",
+      "stations": [
+        {
+          "id": "semaforo-1",
+          "title": "El semáforo de confianza"
+        },
+        {
+          "id": "semaforo-2",
+          "title": "Algo cambió en el chat"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "confianza-digital",
+      "part": "semaforo",
+      "part_title": "¿Esta situación me da confianza?"
+    },
+    "confianza-digital-senales": {
+      "lesson": "confianza-digital-senales",
+      "version": "INF-2-C08-senales-v2",
+      "title": "Ciudadanía digital",
+      "grade": "Segundo",
+      "activity_title": "Actividad: Cuando alguien intenta engañarnos",
+      "stations": [
+        {
+          "id": "senales-1",
+          "title": "Cuatro conversaciones"
+        },
+        {
+          "id": "senales-2",
+          "title": "Detente, busca, cuenta"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "confianza-digital",
+      "part": "senales",
+      "part_title": "Cuando alguien intenta engañarnos"
+    },
+    "confianza-digital-repaso": {
+      "lesson": "confianza-digital-repaso",
+      "version": "INF-2-C08-repaso-v3",
+      "title": "Ciudadanía digital",
+      "grade": "Segundo",
+      "activity_title": "Actividad: ¿Cómo elegimos la opción más segura?",
+      "stations": [
+        {
+          "id": "repaso-1",
+          "title": "Elige la herramienta"
+        },
+        {
+          "id": "repaso-2",
+          "title": "Escoge una respuesta segura"
+        },
+        {
+          "id": "repaso-3",
+          "title": "Rompecabezas del kit de cuidado"
+        }
+      ],
+      "scope": "part",
+      "parent_lesson": "confianza-digital",
+      "part": "repaso",
+      "part_title": "¿Cómo elegimos la opción más segura?"
+    },
+    "confianza-digital": {
+      "lesson": "confianza-digital",
+      "version": "INF-2-C08-final-v3",
+      "title": "Ciudadanía digital",
+      "grade": "Segundo",
+      "activity_title": "Misión final: Ciudadanía digital",
+      "stations": [
+        {
+          "id": "confianza-digital-1",
+          "title": "Expedientes de perfiles"
+        },
+        {
+          "id": "confianza-digital-2",
+          "title": "Algo cambió en el chat"
+        },
+        {
+          "id": "confianza-digital-3",
+          "title": "Detente, busca, cuenta"
+        },
+        {
+          "id": "confianza-digital-4",
+          "title": "Rompecabezas del kit de cuidado"
+        }
+      ]
+    }
+  },
+  "rules": {
+    "INF-2-C01-acceso-v2": {
+      "acceso-1": {
+        "completed": true,
+        "checked": true
+      },
+      "acceso-2": {
+        "completed": true,
+        "loggedIn": true
+      }
+    },
+    "INF-2-C01-escritorio-v2": {
+      "escritorio-1": {
+        "completed": true,
+        "solved": 1,
+        "classified": true
+      },
+      "escritorio-2": {
+        "completed": true,
+        "opened": true
+      }
+    },
+    "INF-2-C01-produccion-v2": {
+      "produccion-1": {
+        "completed": true,
+        "solved": 1,
+        "classified": true
+      },
+      "produccion-2": {
+        "completed": true,
+        "drawn": true
+      }
+    },
+    "INF-2-C01-repaso-v2": {
+      "repaso-1": {
+        "completed": true,
+        "solved": 1,
+        "organized": true
+      },
+      "repaso-2": {
+        "completed": true,
+        "recovered": true
+      }
+    },
+    "INF-2-C01-final-v2": {
+      "entorno-trabajo-1": {
+        "completed": true,
+        "loggedIn": true
+      },
+      "entorno-trabajo-2": {
+        "completed": true,
+        "opened": true
+      },
+      "entorno-trabajo-3": {
+        "completed": true,
+        "drawn": true
+      },
+      "entorno-trabajo-4": {
+        "completed": true,
+        "recovered": true
+      }
+    },
+    "INF-2-C02-externos-v2": {
+      "externos-1": {
+        "completed": true,
+        "solved": 2,
+        "classified": true
+      },
+      "externos-2": {
+        "completed": true,
+        "solved": 2,
+        "organized": true
+      }
+    },
+    "INF-2-C02-externos-v3": {
+      "externos-1": {
+        "completed": true,
+        "solved": 2,
+        "classified": true
+      },
+      "externos-2": {
+        "completed": true,
+        "solved": 2,
+        "organized": true
+      },
+      "externos-3": {
+        "completed": true,
+        "solved": 1,
+        "foundWords": true
+      }
+    },
+    "INF-2-C02-internos-v2": {
+      "internos-1": {
+        "completed": true,
+        "solved": 1,
+        "classified": true
+      },
+      "internos-2": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      }
+    },
+    "INF-2-C02-sistemas-v2": {
+      "sistemas-1": {
+        "completed": true,
+        "solved": 1,
+        "classified": true
+      },
+      "sistemas-2": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      }
+    },
+    "INF-2-C02-repaso-v2": {
+      "repaso-1": {
+        "completed": true,
+        "solved": 1,
+        "trained": true
+      },
+      "repaso-2": {
+        "completed": true,
+        "solved": 3,
+        "decided": true
+      }
+    },
+    "INF-2-C02-final-v2": {
+      "componentes-programas-1": {
+        "completed": true,
+        "solved": 2,
+        "organized": true
+      },
+      "componentes-programas-2": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      },
+      "componentes-programas-3": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      },
+      "componentes-programas-4": {
+        "completed": true,
+        "solved": 3,
+        "decided": true
+      }
+    },
+    "INF-2-C02-final-v3": {
+      "componentes-programas-1": {
+        "completed": true,
+        "solved": 1,
+        "foundWords": true
+      },
+      "componentes-programas-2": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      },
+      "componentes-programas-3": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      },
+      "componentes-programas-4": {
+        "completed": true,
+        "solved": 3,
+        "decided": true
+      }
+    },
+    "INF-2-C03-eventos-v2": {
+      "eventos-1": {
+        "completed": true,
+        "solved": 2,
+        "organized": true
+      },
+      "eventos-2": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C03-secuencias-v2": {
+      "secuencias-1": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "secuencias-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      }
+    },
+    "INF-2-C03-pruebas-v2": {
+      "pruebas-1": {
+        "completed": true,
+        "solved": 1,
+        "organized": true
+      },
+      "pruebas-2": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C03-repaso-v2": {
+      "repaso-1": {
+        "completed": true,
+        "solved": 1,
+        "classified": true
+      },
+      "repaso-2": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C03-final-v2": {
+      "eventos-1": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "eventos-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "eventos-3": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "eventos-4": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C04-repeticion-v2": {
+      "repeticion-1": {
+        "completed": true,
+        "solved": 3,
+        "programmed": true
+      },
+      "repeticion-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      }
+    },
+    "INF-2-C04-dibujos-v2": {
+      "dibujos-1": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "dibujos-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      }
+    },
+    "INF-2-C04-depuracion-v2": {
+      "depuracion-1": {
+        "completed": true,
+        "solved": 1,
+        "organized": true
+      },
+      "depuracion-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      }
+    },
+    "INF-2-C04-repaso-v2": {
+      "repaso-1": {
+        "completed": true,
+        "solved": 3,
+        "created": true
+      },
+      "repaso-2": {
+        "completed": true,
+        "solved": 3,
+        "programmed": true
+      }
+    },
+    "INF-2-C04-final-v2": {
+      "bucles-dibujan-1": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "bucles-dibujan-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "bucles-dibujan-3": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "bucles-dibujan-4": {
+        "completed": true,
+        "solved": 3,
+        "programmed": true
+      }
+    },
+    "INF-2-C05-patrones-v2": {
+      "patrones-1": {
+        "completed": true,
+        "solved": 3,
+        "classified": true
+      },
+      "patrones-2": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      }
+    },
+    "INF-2-C05-capy-guyra-v2": {
+      "capy-guyra-1": {
+        "completed": true,
+        "solved": 2,
+        "organized": true
+      },
+      "capy-guyra-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      }
+    },
+    "INF-2-C05-anidados-v2": {
+      "anidados-1": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "anidados-2": {
+        "completed": true,
+        "solved": 3,
+        "programmed": true
+      }
+    },
+    "INF-2-C05-repaso-v2": {
+      "repaso-1": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "repaso-2": {
+        "completed": true,
+        "solved": 3,
+        "tested": true
+      }
+    },
+    "INF-2-C05-final-v2": {
+      "bucles-anidados-1": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      },
+      "bucles-anidados-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "bucles-anidados-3": {
+        "completed": true,
+        "solved": 3,
+        "programmed": true
+      },
+      "bucles-anidados-4": {
+        "completed": true,
+        "solved": 3,
+        "tested": true
+      }
+    },
+    "INF-2-C06-condiciones-v2": {
+      "condiciones-1": {
+        "completed": true,
+        "solved": 2,
+        "classified": true
+      },
+      "condiciones-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      }
+    },
+    "INF-2-C06-condiciones-v4": {
+      "condiciones-1": {
+        "completed": true,
+        "solved": 2,
+        "classified": true
+      },
+      "condiciones-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "condiciones-3": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C06-sensores-v2": {
+      "sensores-1": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "sensores-2": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      }
+    },
+    "INF-2-C06-combinacion-v2": {
+      "combinacion-1": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "combinacion-2": {
+        "completed": true,
+        "solved": 3,
+        "tested": true
+      }
+    },
+    "INF-2-C06-repaso-v2": {
+      "repaso-1": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "repaso-2": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C06-final-v2": {
+      "condicionales-1": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "condicionales-2": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      },
+      "condicionales-3": {
+        "completed": true,
+        "solved": 3,
+        "tested": true
+      },
+      "condicionales-4": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C06-final-v4": {
+      "condicionales-1": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "condicionales-2": {
+        "completed": true,
+        "solved": 2,
+        "tested": true
+      },
+      "condicionales-3": {
+        "completed": true,
+        "solved": 3,
+        "tested": true
+      },
+      "condicionales-4": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C07-escenario-v2": {
+      "escenario-1": {
+        "completed": true,
+        "solved": 2,
+        "created": true
+      },
+      "escenario-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      }
+    },
+    "INF-2-C07-colisiones-v2": {
+      "colisiones-1": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "colisiones-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      }
+    },
+    "INF-2-C07-colisiones-v4": {
+      "colisiones-1": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "colisiones-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "colisiones-3": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C07-mensajes-v2": {
+      "mensajes-1": {
+        "completed": true,
+        "solved": 1,
+        "classified": true
+      },
+      "mensajes-2": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C07-repaso-v2": {
+      "repaso-1": {
+        "completed": true,
+        "solved": 2,
+        "created": true
+      },
+      "repaso-2": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C07-repaso-v3": {
+      "repaso-1": {
+        "completed": true,
+        "solved": 2,
+        "created": true
+      },
+      "repaso-2": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "repaso-3": {
+        "completed": true,
+        "solved": 1,
+        "created": true
+      }
+    },
+    "INF-2-C07-final-v2": {
+      "historias-bloques-1": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "historias-bloques-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "historias-bloques-3": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "historias-bloques-4": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      }
+    },
+    "INF-2-C07-final-v3": {
+      "historias-bloques-1": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "historias-bloques-2": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "historias-bloques-3": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "historias-bloques-4": {
+        "completed": true,
+        "solved": 1,
+        "created": true
+      }
+    },
+    "INF-2-C07-final-v4": {
+      "historias-bloques-1": {
+        "completed": true,
+        "solved": 1,
+        "programmed": true
+      },
+      "historias-bloques-2": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "historias-bloques-3": {
+        "completed": true,
+        "solved": 2,
+        "programmed": true
+      },
+      "historias-bloques-4": {
+        "completed": true,
+        "solved": 1,
+        "created": true
+      }
+    },
+    "INF-2-C08-identidad-v2": {
+      "identidad-1": {
+        "completed": true,
+        "solved": 1,
+        "classified": true
+      },
+      "identidad-2": {
+        "completed": true,
+        "solved": 2,
+        "decided": true
+      }
+    },
+    "INF-2-C08-semaforo-v2": {
+      "semaforo-1": {
+        "completed": true,
+        "solved": 1,
+        "decided": true
+      },
+      "semaforo-2": {
+        "completed": true,
+        "solved": 1,
+        "decided": true
+      }
+    },
+    "INF-2-C08-senales-v2": {
+      "senales-1": {
+        "completed": true,
+        "solved": 4,
+        "decided": true
+      },
+      "senales-2": {
+        "completed": true,
+        "solved": 1,
+        "decided": true
+      }
+    },
+    "INF-2-C08-repaso-v2": {
+      "repaso-1": {
+        "completed": true,
+        "solved": 1,
+        "decided": true
+      },
+      "repaso-2": {
+        "completed": true,
+        "solved": 3,
+        "decided": true
+      }
+    },
+    "INF-2-C08-repaso-v3": {
+      "repaso-1": {
+        "completed": true,
+        "solved": 1,
+        "decided": true
+      },
+      "repaso-2": {
+        "completed": true,
+        "solved": 3,
+        "decided": true
+      },
+      "repaso-3": {
+        "completed": true,
+        "solved": 1,
+        "assembled": true
+      }
+    },
+    "INF-2-C08-final-v2": {
+      "confianza-digital-1": {
+        "completed": true,
+        "solved": 2,
+        "decided": true
+      },
+      "confianza-digital-2": {
+        "completed": true,
+        "solved": 1,
+        "decided": true
+      },
+      "confianza-digital-3": {
+        "completed": true,
+        "solved": 1,
+        "decided": true
+      },
+      "confianza-digital-4": {
+        "completed": true,
+        "solved": 3,
+        "decided": true
+      }
+    },
+    "INF-2-C08-final-v3": {
+      "confianza-digital-1": {
+        "completed": true,
+        "solved": 2,
+        "decided": true
+      },
+      "confianza-digital-2": {
+        "completed": true,
+        "solved": 1,
+        "decided": true
+      },
+      "confianza-digital-3": {
+        "completed": true,
+        "solved": 1,
+        "decided": true
+      },
+      "confianza-digital-4": {
+        "completed": true,
+        "solved": 1,
+        "assembled": true
+      }
+    }
+  }
+}

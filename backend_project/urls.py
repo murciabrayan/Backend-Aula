@@ -48,8 +48,10 @@ def root_status(request):
         'message': 'Backend activo',
     }
     # Confirma que el despliegue cargó la configuración de sesiones del aula.
-    if getattr(settings, 'AULA_RELEASED_SUBJECTS', None):
+    released_grades = getattr(settings, 'AULA_RELEASED_SUBJECTS_BY_GRADE', None)
+    if released_grades:
         payload['aula'] = 'ok'
+        payload['aula_grados'] = len(released_grades)
     return JsonResponse(payload)
 
 

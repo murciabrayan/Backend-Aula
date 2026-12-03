@@ -1,4 +1,7 @@
 """Published classroom activities for second-grade Informatics."""
+import json
+from pathlib import Path
+
 
 SECOND_GRADE_ACTIVITIES = {}
 SECOND_GRADE_RULES = {}
@@ -110,3 +113,10 @@ for parent, code, title, parts, final_games in CLASSES:
             station['id']: expected_for(game)
             for station, (_challenge, game) in zip(stations, games)
         }
+
+# The v2 contract is exported from the same lesson and practice data the browser uses.
+# Keep v1 validation so links created with the original curriculum remain usable.
+with Path(__file__).with_name('second_grade_curriculum.json').open(encoding='utf-8') as manifest:
+    curriculum = json.load(manifest)
+SECOND_GRADE_ACTIVITIES.update(curriculum['activities'])
+SECOND_GRADE_RULES.update(curriculum['rules'])
