@@ -42,11 +42,15 @@ router.register(r'areas', AreaViewSet)
 def root_status(request):
     # Endpoint publico de salud. NO debe exponer datos de usuarios ni
     # detalles internos (version, errores de BD) por privacidad/seguridad.
-    return JsonResponse({
+    payload = {
         'status': 'ok',
         'service': 'proyecto-aula-backend',
         'message': 'Backend activo',
-    })
+    }
+    # Confirma que el despliegue cargó la configuración de sesiones del aula.
+    if getattr(settings, 'AULA_RELEASED_SUBJECTS', None):
+        payload['aula'] = 'ok'
+    return JsonResponse(payload)
 
 
 def serve_media_file(request, path):
