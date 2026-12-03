@@ -1,0 +1,234 @@
+{
+  "activities": {
+    "robotica-ruedas-y-ejes-piezas-carrito": {
+      "lesson": "robotica-ruedas-y-ejes-piezas-carrito",
+      "version": "ROB-1-C03-piezas-carrito-v1",
+      "title": "Ruedas y ejes",
+      "grade": "Primero",
+      "activity_title": "Actividad: Armamos un carrito",
+      "stations": [
+        {
+          "id": "piezas-carrito-1",
+          "title": "Montamos el carrito"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-ruedas-y-ejes",
+      "part": "piezas-carrito",
+      "part_title": "Armamos un carrito"
+    },
+    "robotica-ruedas-y-ejes-prueba-carrito": {
+      "lesson": "robotica-ruedas-y-ejes-prueba-carrito",
+      "version": "ROB-1-C03-prueba-carrito-v1",
+      "title": "Ruedas y ejes",
+      "grade": "Primero",
+      "activity_title": "Actividad: Probamos cómo rueda",
+      "stations": [
+        {
+          "id": "prueba-carrito-1",
+          "title": "La prueba de las ruedas"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-ruedas-y-ejes",
+      "part": "prueba-carrito",
+      "part_title": "Probamos cómo rueda"
+    },
+    "robotica-ruedas-y-ejes": {
+      "lesson": "robotica-ruedas-y-ejes",
+      "version": "ROB-1-C03-final-v1",
+      "title": "Ruedas y ejes",
+      "grade": "Primero",
+      "activity_title": "Actividad final: Ruedas y ejes",
+      "stations": [
+        {
+          "id": "robotica-ruedas-y-ejes-1",
+          "title": "Montamos el carrito"
+        },
+        {
+          "id": "robotica-ruedas-y-ejes-2",
+          "title": "La prueba de las ruedas"
+        }
+      ],
+      "subject": "robotica"
+    },
+    "biologia-mi-cuerpo-y-mis-sentidos-mapa-cuerpo": {
+      "lesson": "biologia-mi-cuerpo-y-mis-sentidos-mapa-cuerpo",
+      "version": "BIO-1-C01-mapa-cuerpo-v1",
+      "title": "Mi cuerpo y mis sentidos",
+      "grade": "Primero",
+      "activity_title": "Actividad: Mi cuerpo por fuera",
+      "stations": [
+        {
+          "id": "mapa-cuerpo-1",
+          "title": "Ubica las partes en la silueta"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-mi-cuerpo-y-mis-sentidos",
+      "part": "mapa-cuerpo",
+      "part_title": "Mi cuerpo por fuera"
+    },
+    "biologia-mi-cuerpo-y-mis-sentidos-veo-oigo-toco": {
+      "lesson": "biologia-mi-cuerpo-y-mis-sentidos-veo-oigo-toco",
+      "version": "BIO-1-C01-veo-oigo-toco-v1",
+      "title": "Mi cuerpo y mis sentidos",
+      "grade": "Primero",
+      "activity_title": "Actividad: Veo, oigo y toco",
+      "stations": [
+        {
+          "id": "veo-oigo-toco-1",
+          "title": "Elige el sentido que da la pista"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-mi-cuerpo-y-mis-sentidos",
+      "part": "veo-oigo-toco",
+      "part_title": "Veo, oigo y toco"
+    },
+    "biologia-mi-cuerpo-y-mis-sentidos-huelo-saboreo": {
+      "lesson": "biologia-mi-cuerpo-y-mis-sentidos-huelo-saboreo",
+      "version": "BIO-1-C01-huelo-saboreo-v1",
+      "title": "Mi cuerpo y mis sentidos",
+      "grade": "Primero",
+      "activity_title": "Actividad: Huelo y saboreo",
+      "stations": [
+        {
+          "id": "huelo-saboreo-1",
+          "title": "¿Huele o sabe?"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-mi-cuerpo-y-mis-sentidos",
+      "part": "huelo-saboreo",
+      "part_title": "Huelo y saboreo"
+    },
+    "biologia-mi-cuerpo-y-mis-sentidos-pistas-sentidos": {
+      "lesson": "biologia-mi-cuerpo-y-mis-sentidos-pistas-sentidos",
+      "version": "BIO-1-C01-pistas-sentidos-v1",
+      "title": "Mi cuerpo y mis sentidos",
+      "grade": "Primero",
+      "activity_title": "Actividad: Pequeños detectives de los sentidos",
+      "stations": [
+        {
+          "id": "pistas-sentidos-1",
+          "title": "Resuelve el misterio"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-mi-cuerpo-y-mis-sentidos",
+      "part": "pistas-sentidos",
+      "part_title": "Pequeños detectives de los sentidos"
+    },
+    "biologia-mi-cuerpo-y-mis-sentidos": {
+      "lesson": "biologia-mi-cuerpo-y-mis-sentidos",
+      "version": "BIO-1-C01-final-v1",
+      "title": "Mi cuerpo y mis sentidos",
+      "grade": "Primero",
+      "activity_title": "Actividad final: Mi cuerpo y mis sentidos",
+      "stations": [
+        {
+          "id": "bio-1-sentidos-1",
+          "title": "Ubica las partes en la silueta"
+        },
+        {
+          "id": "bio-1-sentidos-2",
+          "title": "Elige el sentido que da la pista"
+        },
+        {
+          "id": "bio-1-sentidos-3",
+          "title": "¿Huele o sabe?"
+        },
+        {
+          "id": "bio-1-sentidos-4",
+          "title": "Resuelve el misterio"
+        }
+      ],
+      "subject": "biologia"
+    }
+  },
+  "rules": {
+    "ROB-1-C03-piezas-carrito-v1": {
+      "piezas-carrito-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "ROB-1-C03-prueba-carrito-v1": {
+      "prueba-carrito-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "ROB-1-C03-final-v1": {
+      "robotica-ruedas-y-ejes-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "robotica-ruedas-y-ejes-2": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C01-mapa-cuerpo-v1": {
+      "mapa-cuerpo-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C01-veo-oigo-toco-v1": {
+      "veo-oigo-toco-1": {
+        "completed": true,
+        "solved": 3,
+        "checked": true
+      }
+    },
+    "BIO-1-C01-huelo-saboreo-v1": {
+      "huelo-saboreo-1": {
+        "completed": true,
+        "solved": 3,
+        "checked": true
+      }
+    },
+    "BIO-1-C01-pistas-sentidos-v1": {
+      "pistas-sentidos-1": {
+        "completed": true,
+        "solved": 2,
+        "checked": true
+      }
+    },
+    "BIO-1-C01-final-v1": {
+      "bio-1-sentidos-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "bio-1-sentidos-2": {
+        "completed": true,
+        "solved": 3,
+        "checked": true
+      },
+      "bio-1-sentidos-3": {
+        "completed": true,
+        "solved": 3,
+        "checked": true
+      },
+      "bio-1-sentidos-4": {
+        "completed": true,
+        "solved": 2,
+        "checked": true
+      }
+    }
+  }
+}

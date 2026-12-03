@@ -1,0 +1,598 @@
+{
+  "activities": {
+    "biologia-primero-seres-vivos-vivo-objeto": {
+      "lesson": "biologia-primero-seres-vivos-vivo-objeto",
+      "version": "BIO-1-C02-vivo-objeto-v1",
+      "title": "Seres vivos a nuestro alrededor",
+      "grade": "Primero",
+      "activity_title": "Actividad: ¿Está vivo?",
+      "stations": [
+        {
+          "id": "vivo-objeto-1",
+          "title": "Clasifica lo que encontraste"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-seres-vivos",
+      "part": "vivo-objeto",
+      "part_title": "¿Está vivo?"
+    },
+    "biologia-primero-seres-vivos-necesidades": {
+      "lesson": "biologia-primero-seres-vivos-necesidades",
+      "version": "BIO-1-C02-necesidades-v1",
+      "title": "Seres vivos a nuestro alrededor",
+      "grade": "Primero",
+      "activity_title": "Actividad: ¿Qué necesita para vivir?",
+      "stations": [
+        {
+          "id": "necesidades-1",
+          "title": "Busca un buen sitio"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-seres-vivos",
+      "part": "necesidades",
+      "part_title": "¿Qué necesita para vivir?"
+    },
+    "biologia-primero-seres-vivos-crece-cambia": {
+      "lesson": "biologia-primero-seres-vivos-crece-cambia",
+      "version": "BIO-1-C02-crece-cambia-v1",
+      "title": "Seres vivos a nuestro alrededor",
+      "grade": "Primero",
+      "activity_title": "Actividad: Vemos crecer a los seres vivos",
+      "stations": [
+        {
+          "id": "crece-cambia-1",
+          "title": "Ordena la historia de la planta"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-seres-vivos",
+      "part": "crece-cambia",
+      "part_title": "Vemos crecer a los seres vivos"
+    },
+    "biologia-primero-seres-vivos-cuidado-vivo": {
+      "lesson": "biologia-primero-seres-vivos-cuidado-vivo",
+      "version": "BIO-1-C02-cuidado-vivo-v1",
+      "title": "Seres vivos a nuestro alrededor",
+      "grade": "Primero",
+      "activity_title": "Actividad: Cuidamos lo que está vivo",
+      "stations": [
+        {
+          "id": "cuidado-vivo-1",
+          "title": "Observa con cuidado"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-seres-vivos",
+      "part": "cuidado-vivo",
+      "part_title": "Cuidamos lo que está vivo"
+    },
+    "biologia-primero-seres-vivos": {
+      "lesson": "biologia-primero-seres-vivos",
+      "version": "BIO-1-C02-final-v1",
+      "title": "Seres vivos a nuestro alrededor",
+      "grade": "Primero",
+      "activity_title": "Actividad final: Seres vivos a nuestro alrededor",
+      "stations": [
+        {
+          "id": "bio1c2-1",
+          "title": "Clasifica lo que encontraste"
+        },
+        {
+          "id": "bio1c2-2",
+          "title": "Busca un buen sitio"
+        },
+        {
+          "id": "bio1c2-3",
+          "title": "Ordena la historia de la planta"
+        },
+        {
+          "id": "bio1c2-4",
+          "title": "Observa con cuidado"
+        }
+      ],
+      "subject": "biologia"
+    },
+    "biologia-primero-semillas-semillas-formas": {
+      "lesson": "biologia-primero-semillas-semillas-formas",
+      "version": "BIO-1-C03-semillas-formas-v1",
+      "title": "De la semilla a la planta",
+      "grade": "Primero",
+      "activity_title": "Actividad: Semillas de muchas formas",
+      "stations": [
+        {
+          "id": "semillas-formas-1",
+          "title": "Separa observaciones de opiniones"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-semillas",
+      "part": "semillas-formas",
+      "part_title": "Semillas de muchas formas"
+    },
+    "biologia-primero-semillas-raiz-hojas": {
+      "lesson": "biologia-primero-semillas-raiz-hojas",
+      "version": "BIO-1-C03-raiz-hojas-v1",
+      "title": "De la semilla a la planta",
+      "grade": "Primero",
+      "activity_title": "Actividad: Raíces, tallo y hojas",
+      "stations": [
+        {
+          "id": "raiz-hojas-1",
+          "title": "Pon nombre a la planta"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-semillas",
+      "part": "raiz-hojas",
+      "part_title": "Raíces, tallo y hojas"
+    },
+    "biologia-primero-semillas-semillero": {
+      "lesson": "biologia-primero-semillas-semillero",
+      "version": "BIO-1-C03-semillero-v1",
+      "title": "De la semilla a la planta",
+      "grade": "Primero",
+      "activity_title": "Actividad: Armamos un semillero",
+      "stations": [
+        {
+          "id": "semillero-1",
+          "title": "Prepara el vaso para observar"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-semillas",
+      "part": "semillero",
+      "part_title": "Armamos un semillero"
+    },
+    "biologia-primero-semillas-diario-planta": {
+      "lesson": "biologia-primero-semillas-diario-planta",
+      "version": "BIO-1-C03-diario-planta-v1",
+      "title": "De la semilla a la planta",
+      "grade": "Primero",
+      "activity_title": "Actividad: Mi diario de crecimiento",
+      "stations": [
+        {
+          "id": "diario-planta-1",
+          "title": "Elige el registro observable"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-semillas",
+      "part": "diario-planta",
+      "part_title": "Mi diario de crecimiento"
+    },
+    "biologia-primero-semillas": {
+      "lesson": "biologia-primero-semillas",
+      "version": "BIO-1-C03-final-v1",
+      "title": "De la semilla a la planta",
+      "grade": "Primero",
+      "activity_title": "Actividad final: De la semilla a la planta",
+      "stations": [
+        {
+          "id": "bio1c3-1",
+          "title": "Separa observaciones de opiniones"
+        },
+        {
+          "id": "bio1c3-2",
+          "title": "Pon nombre a la planta"
+        },
+        {
+          "id": "bio1c3-3",
+          "title": "Prepara el vaso para observar"
+        },
+        {
+          "id": "bio1c3-4",
+          "title": "Elige el registro observable"
+        }
+      ],
+      "subject": "biologia"
+    },
+    "biologia-primero-animales-animales-mueven": {
+      "lesson": "biologia-primero-animales-animales-mueven",
+      "version": "BIO-1-C04-animales-mueven-v1",
+      "title": "Cómo se mueven los animales",
+      "grade": "Primero",
+      "activity_title": "Actividad: Caminan, nadan, vuelan",
+      "stations": [
+        {
+          "id": "animales-mueven-1",
+          "title": "Cada animal en acción"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-animales",
+      "part": "animales-mueven",
+      "part_title": "Caminan, nadan, vuelan"
+    },
+    "biologia-primero-animales-donde-viven": {
+      "lesson": "biologia-primero-animales-donde-viven",
+      "version": "BIO-1-C04-donde-viven-v1",
+      "title": "Cómo se mueven los animales",
+      "grade": "Primero",
+      "activity_title": "Actividad: El lugar donde viven",
+      "stations": [
+        {
+          "id": "donde-viven-1",
+          "title": "Busca un lugar adecuado"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-animales",
+      "part": "donde-viven",
+      "part_title": "El lugar donde viven"
+    },
+    "biologia-primero-animales-partes-ayudan": {
+      "lesson": "biologia-primero-animales-partes-ayudan",
+      "version": "BIO-1-C04-partes-ayudan-v1",
+      "title": "Cómo se mueven los animales",
+      "grade": "Primero",
+      "activity_title": "Actividad: Partes del cuerpo que les ayudan",
+      "stations": [
+        {
+          "id": "partes-ayudan-1",
+          "title": "El pez se impulsa"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-animales",
+      "part": "partes-ayudan",
+      "part_title": "Partes del cuerpo que les ayudan"
+    },
+    "biologia-primero-animales-animal-cambio": {
+      "lesson": "biologia-primero-animales-animal-cambio",
+      "version": "BIO-1-C04-animal-cambio-v1",
+      "title": "Cómo se mueven los animales",
+      "grade": "Primero",
+      "activity_title": "Actividad: El hábitat cambia",
+      "stations": [
+        {
+          "id": "animal-cambio-1",
+          "title": "Ayuda al estanque"
+        }
+      ],
+      "subject": "biologia",
+      "scope": "part",
+      "parent_lesson": "biologia-primero-animales",
+      "part": "animal-cambio",
+      "part_title": "El hábitat cambia"
+    },
+    "biologia-primero-animales": {
+      "lesson": "biologia-primero-animales",
+      "version": "BIO-1-C04-final-v1",
+      "title": "Cómo se mueven los animales",
+      "grade": "Primero",
+      "activity_title": "Actividad final: Cómo se mueven los animales",
+      "stations": [
+        {
+          "id": "bio1c4-1",
+          "title": "Cada animal en acción"
+        },
+        {
+          "id": "bio1c4-2",
+          "title": "Busca un lugar adecuado"
+        },
+        {
+          "id": "bio1c4-3",
+          "title": "El pez se impulsa"
+        },
+        {
+          "id": "bio1c4-4",
+          "title": "Ayuda al estanque"
+        }
+      ],
+      "subject": "biologia"
+    },
+    "robotica-primero-palancas-palanca-partes": {
+      "lesson": "robotica-primero-palancas-palanca-partes",
+      "version": "ROB-1-C04-palanca-partes-v1",
+      "title": "Palancas y puentes levadizos",
+      "grade": "Primero",
+      "activity_title": "Actividad: La palanca y sus tres partes",
+      "stations": [
+        {
+          "id": "palanca-partes-1",
+          "title": "Coloca los nombres del balancín"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-primero-palancas",
+      "part": "palanca-partes",
+      "part_title": "La palanca y sus tres partes"
+    },
+    "robotica-primero-palancas-palanca-distancia": {
+      "lesson": "robotica-primero-palancas-palanca-distancia",
+      "version": "ROB-1-C04-palanca-distancia-v1",
+      "title": "Palancas y puentes levadizos",
+      "grade": "Primero",
+      "activity_title": "Actividad: Probamos dónde empujar",
+      "stations": [
+        {
+          "id": "palanca-distancia-1",
+          "title": "Prueba dos puntos de empuje"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-primero-palancas",
+      "part": "palanca-distancia",
+      "part_title": "Probamos dónde empujar"
+    },
+    "robotica-primero-palancas-puente-carton": {
+      "lesson": "robotica-primero-palancas-puente-carton",
+      "version": "ROB-1-C04-puente-carton-v1",
+      "title": "Palancas y puentes levadizos",
+      "grade": "Primero",
+      "activity_title": "Actividad: Construimos un puente que gira",
+      "stations": [
+        {
+          "id": "puente-carton-1",
+          "title": "Monta el puente de cartón"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-primero-palancas",
+      "part": "puente-carton",
+      "part_title": "Construimos un puente que gira"
+    },
+    "robotica-primero-palancas-puente-mejora": {
+      "lesson": "robotica-primero-palancas-puente-mejora",
+      "version": "ROB-1-C04-puente-mejora-v1",
+      "title": "Palancas y puentes levadizos",
+      "grade": "Primero",
+      "activity_title": "Actividad: Ajustamos el puente",
+      "stations": [
+        {
+          "id": "puente-mejora-1",
+          "title": "Elige un ajuste para la base"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-primero-palancas",
+      "part": "puente-mejora",
+      "part_title": "Ajustamos el puente"
+    },
+    "robotica-primero-palancas": {
+      "lesson": "robotica-primero-palancas",
+      "version": "ROB-1-C04-final-v1",
+      "title": "Palancas y puentes levadizos",
+      "grade": "Primero",
+      "activity_title": "Actividad final: Palancas y puentes levadizos",
+      "stations": [
+        {
+          "id": "rob1c4-1",
+          "title": "Coloca los nombres del balancín"
+        },
+        {
+          "id": "rob1c4-2",
+          "title": "Prueba dos puntos de empuje"
+        },
+        {
+          "id": "rob1c4-3",
+          "title": "Monta el puente de cartón"
+        },
+        {
+          "id": "rob1c4-4",
+          "title": "Elige un ajuste para la base"
+        }
+      ],
+      "subject": "robotica"
+    }
+  },
+  "rules": {
+    "BIO-1-C02-vivo-objeto-v1": {
+      "vivo-objeto-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C02-necesidades-v1": {
+      "necesidades-1": {
+        "completed": true,
+        "solved": 2,
+        "checked": true
+      }
+    },
+    "BIO-1-C02-crece-cambia-v1": {
+      "crece-cambia-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C02-cuidado-vivo-v1": {
+      "cuidado-vivo-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C02-final-v1": {
+      "bio1c2-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "bio1c2-2": {
+        "completed": true,
+        "solved": 2,
+        "checked": true
+      },
+      "bio1c2-3": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "bio1c2-4": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C03-semillas-formas-v1": {
+      "semillas-formas-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C03-raiz-hojas-v1": {
+      "raiz-hojas-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C03-semillero-v1": {
+      "semillero-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C03-diario-planta-v1": {
+      "diario-planta-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C03-final-v1": {
+      "bio1c3-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "bio1c3-2": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "bio1c3-3": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "bio1c3-4": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C04-animales-mueven-v1": {
+      "animales-mueven-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C04-donde-viven-v1": {
+      "donde-viven-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C04-partes-ayudan-v1": {
+      "partes-ayudan-1": {
+        "completed": true,
+        "solved": 2,
+        "checked": true
+      }
+    },
+    "BIO-1-C04-animal-cambio-v1": {
+      "animal-cambio-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "BIO-1-C04-final-v1": {
+      "bio1c4-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "bio1c4-2": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "bio1c4-3": {
+        "completed": true,
+        "solved": 2,
+        "checked": true
+      },
+      "bio1c4-4": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "ROB-1-C04-palanca-partes-v1": {
+      "palanca-partes-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "ROB-1-C04-palanca-distancia-v1": {
+      "palanca-distancia-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "ROB-1-C04-puente-carton-v1": {
+      "puente-carton-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "ROB-1-C04-puente-mejora-v1": {
+      "puente-mejora-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    },
+    "ROB-1-C04-final-v1": {
+      "rob1c4-1": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "rob1c4-2": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "rob1c4-3": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      },
+      "rob1c4-4": {
+        "completed": true,
+        "solved": 1,
+        "checked": true
+      }
+    }
+  }
+}

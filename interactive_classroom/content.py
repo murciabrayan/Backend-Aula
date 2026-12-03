@@ -11,6 +11,9 @@ from .first_path_activities import FIRST_PATH_ACTIVITIES, FIRST_PATH_RULES
 from .second_grade_activities import SECOND_GRADE_ACTIVITIES, SECOND_GRADE_RULES
 from .third_grade_activities import THIRD_GRADE_ACTIVITIES, THIRD_GRADE_RULES
 from .explorer_activities import EXPLORER_ACTIVITIES, EXPLORER_RULES
+from .robotics_first_activities import ROBOTICS_FIRST_ACTIVITIES, ROBOTICS_FIRST_RULES
+from .primary_activities import PRIMARY_ACTIVITIES, PRIMARY_RULES
+from .annual_activities import ANNUAL_ACTIVITIES, ANNUAL_RULES
 
 
 LESSON = 'partes-del-computador'
@@ -41,13 +44,17 @@ DESKTOP_ACTIVITY = {
         {'id': 'desktop-project', 'title': 'Crea, guarda y recupera'},
     ],
 }
-PUBLISHED = {LESSON: ACTIVITY, 'escritorio': DESKTOP_ACTIVITY, **EXPLORER_ACTIVITIES, **PART_ACTIVITIES, **SEQUENCE_ACTIVITIES, **TECHNOLOGY_ACTIVITIES, **PROJECT_ACTIVITIES, **PROGRAMMING_ACTIVITIES, **FIRST_PATH_ACTIVITIES, **SECOND_GRADE_ACTIVITIES, **THIRD_GRADE_ACTIVITIES}
+PUBLISHED = {LESSON: ACTIVITY, 'escritorio': DESKTOP_ACTIVITY, **EXPLORER_ACTIVITIES, **PART_ACTIVITIES, **SEQUENCE_ACTIVITIES, **TECHNOLOGY_ACTIVITIES, **PROJECT_ACTIVITIES, **PROGRAMMING_ACTIVITIES, **FIRST_PATH_ACTIVITIES, **SECOND_GRADE_ACTIVITIES, **THIRD_GRADE_ACTIVITIES,
+             **ROBOTICS_FIRST_ACTIVITIES, **PRIMARY_ACTIVITIES, **ANNUAL_ACTIVITIES}
 
 
 def published_activity(lesson):
     activity = PUBLISHED.get(lesson)
     released_grades = getattr(settings, 'AULA_RELEASED_GRADES', ['*'])
-    if activity is None or ('*' not in released_grades and activity.get('grade') not in released_grades):
+    released_subjects = getattr(settings, 'AULA_RELEASED_SUBJECTS', None)
+    if (activity is None
+            or ('*' not in released_grades and activity.get('grade') not in released_grades)
+            or (released_subjects is not None and activity.get('subject', 'informatica') not in released_subjects)):
         raise ValidationError({'lesson': 'Esta clase todavía no tiene una actividad final publicada.'})
     return deepcopy(activity)
 
@@ -71,7 +78,8 @@ def validated_evidence(station, value, version=VERSION):
         'desktop-windows': {'actions': 5},
         'desktop-project': {'drawn': True, 'stamps': 2, 'titled': True, 'saved': True, 'recovered': True},
     }}
-    expected = {**rules, **EXPLORER_RULES, **PART_RULES, **SEQUENCE_RULES, **TECHNOLOGY_RULES, **PROJECT_RULES, **PROGRAMMING_RULES, **FIRST_PATH_RULES, **SECOND_GRADE_RULES, **THIRD_GRADE_RULES}.get(version, {}).get(station)
+    expected = {**rules, **EXPLORER_RULES, **PART_RULES, **SEQUENCE_RULES, **TECHNOLOGY_RULES, **PROJECT_RULES, **PROGRAMMING_RULES, **FIRST_PATH_RULES, **SECOND_GRADE_RULES, **THIRD_GRADE_RULES,
+                **ROBOTICS_FIRST_RULES, **PRIMARY_RULES, **ANNUAL_RULES}.get(version, {}).get(station)
     if not expected or any(type(value.get(k)) is not type(v) or value.get(k) != v for k, v in expected.items()):
         raise ValidationError({'evidence': 'El desafío todavía no tiene todos sus objetivos completos.'})
     return expected.copy()

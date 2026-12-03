@@ -1,0 +1,460 @@
+{
+  "activities": {
+    "robotica-makey-makey-robots": {
+      "lesson": "robotica-makey-makey-robots",
+      "version": "ROB-1-C01-robots-v1",
+      "title": "Introducción a Makey Makey",
+      "grade": "Primero",
+      "activity_title": "Actividad: Los robots",
+      "stations": [
+        {
+          "id": "robots-1",
+          "title": "Conoce las partes"
+        },
+        {
+          "id": "robots-2",
+          "title": "Arma el robot de cartón"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-makey-makey",
+      "part": "robots",
+      "part_title": "Los robots"
+    },
+    "robotica-makey-makey-placa": {
+      "lesson": "robotica-makey-makey-placa",
+      "version": "ROB-1-C01-placa-v1",
+      "title": "Introducción a Makey Makey",
+      "grade": "Primero",
+      "activity_title": "Actividad: La placa Makey Makey",
+      "stations": [
+        {
+          "id": "placa-1",
+          "title": "Conecta la placa"
+        },
+        {
+          "id": "placa-2",
+          "title": "El piano de las señales"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-makey-makey",
+      "part": "placa",
+      "part_title": "La placa Makey Makey"
+    },
+    "robotica-makey-makey-senales": {
+      "lesson": "robotica-makey-makey-senales",
+      "version": "ROB-1-C01-senales-v1",
+      "title": "Introducción a Makey Makey",
+      "grade": "Primero",
+      "activity_title": "Actividad: Enviando señales",
+      "stations": [
+        {
+          "id": "senales-1",
+          "title": "¿Cómo llega la señal?"
+        },
+        {
+          "id": "senales-2",
+          "title": "El camino del astronauta"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-makey-makey",
+      "part": "senales",
+      "part_title": "Enviando señales"
+    },
+    "robotica-makey-makey-botones": {
+      "lesson": "robotica-makey-makey-botones",
+      "version": "ROB-1-C01-botones-v1",
+      "title": "Introducción a Makey Makey",
+      "grade": "Primero",
+      "activity_title": "Actividad: Creando botones",
+      "stations": [
+        {
+          "id": "botones-1",
+          "title": "Pulsa y suelta"
+        },
+        {
+          "id": "botones-2",
+          "title": "Salta hasta el portal"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-makey-makey",
+      "part": "botones",
+      "part_title": "Creando botones"
+    },
+    "robotica-makey-makey-repaso-placa": {
+      "lesson": "robotica-makey-makey-repaso-placa",
+      "version": "ROB-1-C01-repaso-placa-v1",
+      "title": "Introducción a Makey Makey",
+      "grade": "Primero",
+      "activity_title": "Actividad: Repaso de Makey Makey",
+      "stations": [
+        {
+          "id": "repaso-placa-1",
+          "title": "La ruta de una señal"
+        },
+        {
+          "id": "repaso-placa-2",
+          "title": "El control que funciona"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-makey-makey",
+      "part": "repaso-placa",
+      "part_title": "Repaso de Makey Makey"
+    },
+    "robotica-makey-makey": {
+      "lesson": "robotica-makey-makey",
+      "version": "ROB-1-C01-final-v1",
+      "title": "Introducción a Makey Makey",
+      "grade": "Primero",
+      "activity_title": "Actividad final: Introducción a Makey Makey",
+      "stations": [
+        {
+          "id": "robotica-makey-makey-1",
+          "title": "Arma el robot de cartón"
+        },
+        {
+          "id": "robotica-makey-makey-2",
+          "title": "El piano de las señales"
+        },
+        {
+          "id": "robotica-makey-makey-3",
+          "title": "El camino del astronauta"
+        },
+        {
+          "id": "robotica-makey-makey-4",
+          "title": "Salta hasta el portal"
+        },
+        {
+          "id": "robotica-makey-makey-5",
+          "title": "El control que funciona"
+        }
+      ],
+      "subject": "robotica"
+    },
+    "robotica-creati-labs-safari": {
+      "lesson": "robotica-creati-labs-safari",
+      "version": "ROB-1-C02-safari-v1",
+      "title": "Creati Labs",
+      "grade": "Primero",
+      "activity_title": "Actividad: El safari",
+      "stations": [
+        {
+          "id": "safari-1",
+          "title": "¿Cuáles son animales salvajes?"
+        },
+        {
+          "id": "safari-2",
+          "title": "Sonidos de la sabana"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-creati-labs",
+      "part": "safari",
+      "part_title": "El safari"
+    },
+    "robotica-creati-labs-baloncesto": {
+      "lesson": "robotica-creati-labs-baloncesto",
+      "version": "ROB-1-C02-baloncesto-v1",
+      "title": "Creati Labs",
+      "grade": "Primero",
+      "activity_title": "Actividad: El baloncesto",
+      "stations": [
+        {
+          "id": "baloncesto-1",
+          "title": "¿Fue canasta?"
+        },
+        {
+          "id": "baloncesto-2",
+          "title": "Tiros libres"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-creati-labs",
+      "part": "baloncesto",
+      "part_title": "El baloncesto"
+    },
+    "robotica-creati-labs-musica": {
+      "lesson": "robotica-creati-labs-musica",
+      "version": "ROB-1-C02-musica-v1",
+      "title": "Creati Labs",
+      "grade": "Primero",
+      "activity_title": "Actividad: El sonido y la música",
+      "stations": [
+        {
+          "id": "musica-1",
+          "title": "Instrumentos y otros sonidos"
+        },
+        {
+          "id": "musica-2",
+          "title": "Toca una melodía"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-creati-labs",
+      "part": "musica",
+      "part_title": "El sonido y la música"
+    },
+    "robotica-creati-labs-creati-bot": {
+      "lesson": "robotica-creati-labs-creati-bot",
+      "version": "ROB-1-C02-creati-bot-v1",
+      "title": "Creati Labs",
+      "grade": "Primero",
+      "activity_title": "Actividad: Un nuevo CreatiBot",
+      "stations": [
+        {
+          "id": "creati-bot-1",
+          "title": "Construimos en equipo"
+        },
+        {
+          "id": "creati-bot-2",
+          "title": "Astro en la Luna"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-creati-labs",
+      "part": "creati-bot",
+      "part_title": "Un nuevo CreatiBot"
+    },
+    "robotica-creati-labs-repaso-labs": {
+      "lesson": "robotica-creati-labs-repaso-labs",
+      "version": "ROB-1-C02-repaso-labs-v1",
+      "title": "Creati Labs",
+      "grade": "Primero",
+      "activity_title": "Actividad: Repaso de Creati Labs",
+      "stations": [
+        {
+          "id": "repaso-labs-1",
+          "title": "¿Qué hace cada invento?"
+        },
+        {
+          "id": "repaso-labs-2",
+          "title": "El festival de los inventos"
+        }
+      ],
+      "subject": "robotica",
+      "scope": "part",
+      "parent_lesson": "robotica-creati-labs",
+      "part": "repaso-labs",
+      "part_title": "Repaso de Creati Labs"
+    },
+    "robotica-creati-labs": {
+      "lesson": "robotica-creati-labs",
+      "version": "ROB-1-C02-final-v1",
+      "title": "Creati Labs",
+      "grade": "Primero",
+      "activity_title": "Actividad final: Creati Labs",
+      "stations": [
+        {
+          "id": "robotica-creati-labs-1",
+          "title": "Sonidos de la sabana"
+        },
+        {
+          "id": "robotica-creati-labs-2",
+          "title": "Tiros libres"
+        },
+        {
+          "id": "robotica-creati-labs-3",
+          "title": "Toca una melodía"
+        },
+        {
+          "id": "robotica-creati-labs-4",
+          "title": "Astro en la Luna"
+        },
+        {
+          "id": "robotica-creati-labs-5",
+          "title": "El festival de los inventos"
+        }
+      ],
+      "subject": "robotica"
+    }
+  },
+  "rules": {
+    "ROB-1-C01-robots-v1": {
+      "robots-1": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      },
+      "robots-2": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      }
+    },
+    "ROB-1-C01-placa-v1": {
+      "placa-1": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      },
+      "placa-2": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      }
+    },
+    "ROB-1-C01-senales-v1": {
+      "senales-1": {
+        "completed": true,
+        "solved": 3,
+        "practiced": true
+      },
+      "senales-2": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      }
+    },
+    "ROB-1-C01-botones-v1": {
+      "botones-1": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      },
+      "botones-2": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      }
+    },
+    "ROB-1-C01-repaso-placa-v1": {
+      "repaso-placa-1": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      },
+      "repaso-placa-2": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      }
+    },
+    "ROB-1-C01-final-v1": {
+      "robotica-makey-makey-1": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      },
+      "robotica-makey-makey-2": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      },
+      "robotica-makey-makey-3": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      },
+      "robotica-makey-makey-4": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      },
+      "robotica-makey-makey-5": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      }
+    },
+    "ROB-1-C02-safari-v1": {
+      "safari-1": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      },
+      "safari-2": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      }
+    },
+    "ROB-1-C02-baloncesto-v1": {
+      "baloncesto-1": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      },
+      "baloncesto-2": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      }
+    },
+    "ROB-1-C02-musica-v1": {
+      "musica-1": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      },
+      "musica-2": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      }
+    },
+    "ROB-1-C02-creati-bot-v1": {
+      "creati-bot-1": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      },
+      "creati-bot-2": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      }
+    },
+    "ROB-1-C02-repaso-labs-v1": {
+      "repaso-labs-1": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      },
+      "repaso-labs-2": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      }
+    },
+    "ROB-1-C02-final-v1": {
+      "robotica-creati-labs-1": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      },
+      "robotica-creati-labs-2": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      },
+      "robotica-creati-labs-3": {
+        "completed": true,
+        "solved": 2,
+        "practiced": true
+      },
+      "robotica-creati-labs-4": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      },
+      "robotica-creati-labs-5": {
+        "completed": true,
+        "solved": 1,
+        "practiced": true
+      }
+    }
+  }
+}
